@@ -1,0 +1,19 @@
+name = "Rodeo"
+repository = "https://github.com/lordgreg/rodeo"
+alternatives_to = [
+  { name = "ranger", relation = "partial", notes = "Both offer terminal file browsing and Vim-style keys; Rodeo uses a dual-pane layout rather than ranger's column-based workflow." },
+]
+category = "terminal"
+binaries = ["rodeo"]
+
+# The crates.io crate named rodeo is unrelated to this project.
+# Explicit release-only routes prevent the inferred Cargo fallback,
+# including on platforms without a published binary.
+[install.linux]
+type = "github-release"
+
+[install.macos]
+type = "github-release"
+
+[install.windows]
+type = "github-release"
